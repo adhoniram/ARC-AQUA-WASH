@@ -1,0 +1,158 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>About & Policies | ARC AQUA WASH</title>
+    <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css" rel="stylesheet">
+    <style>
+:root {
+    --primary: #ffffff;
+    --bg: #0a0a0a;
+    --accent: #111111;
+    --border: #222222;
+    --text-main: #f5f5f5;
+    --text-dim: #a0a0a0;
+    --whatsapp: #25d366;
+    --transition: all 0.4s cubic-bezier(0.16, 1, 0.3, 1);
+}
+
+* { margin: 0; padding: 0; box-sizing: border-box; font-family: 'Inter', -apple-system, sans-serif; scroll-behavior: smooth; }
+body { background-color: var(--bg); color: var(--text-main); line-height: 1.6; overflow-x: hidden; }
+
+.container { max-width: 1200px; margin: 0 auto; padding: 0 24px; }
+.btn { padding: 14px 32px; border-radius: 4px; text-decoration: none; font-weight: 600; transition: var(--transition); display: inline-block; cursor: pointer; border: none; font-size: 0.9rem; text-transform: uppercase; letter-spacing: 1px; }
+.btn-primary { background: var(--primary); color: var(--bg); }
+.btn-primary:hover { transform: translateY(-3px); box-shadow: 0 10px 30px rgba(255,255,255,0.15); opacity: 0.9; }
+
+nav { padding: 25px 0; border-bottom: 1px solid var(--border); position: sticky; top: 0; background: rgba(10,10,10,0.85); backdrop-filter: blur(12px); z-index: 1000; }
+.nav-content { display: flex; justify-content: space-between; align-items: center; }
+.logo { font-size: 1.4rem; font-weight: 900; letter-spacing: 3px; color: #fff; text-decoration: none; }
+.nav-links a { color: var(--text-dim); text-decoration: none; margin-left: 30px; font-size: 0.8rem; font-weight: 500; transition: var(--transition); letter-spacing: 1px; }
+.nav-links a:hover { color: var(--primary); }
+
+.hero { padding: 140px 0 100px; text-align: center; animation: fadeInUp 1s ease; }
+.hero h1 { font-size: clamp(2.5rem, 7vw, 5rem); margin-bottom: 24px; line-height: 1; font-weight: 800; }
+.hero p { color: var(--text-dim); max-width: 650px; margin: 0 auto 40px; font-size: 1.2rem; font-weight: 300; }
+
+.section-title { text-align: center; margin-bottom: 60px; font-size: 2.5rem; font-weight: 700; }
+
+.services-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(320px, 1fr)); gap: 24px; }
+.card { background: var(--accent); padding: 50px 40px; border-radius: 0px; transition: var(--transition); border: 1px solid var(--border); position: relative; overflow: hidden; }
+.card:hover { border-color: #444; transform: translateY(-10px); background: #161616; }
+.card i { font-size: 2.5rem; margin-bottom: 25px; color: var(--primary); display: block; }
+.card h3 { font-size: 1.5rem; margin-bottom: 15px; }
+.card p { color: var(--text-dim); font-size: 0.95rem; }
+
+.booking-box { background: var(--accent); padding: 60px; border-radius: 8px; border: 1px solid var(--border); max-width: 900px; margin: 80px auto; }
+.form-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 20px; }
+input, select, textarea { background: #000; border: 1px solid var(--border); padding: 16px; color: white; border-radius: 4px; width: 100%; outline: none; transition: 0.3s; }
+input:focus, select:focus { border-color: var(--primary); }
+
+.whatsapp-float { position: fixed; bottom: 40px; right: 40px; background: var(--whatsapp); width: 65px; height: 65px; border-radius: 50%; display: flex; align-items: center; justify-content: center; font-size: 32px; color: white; box-shadow: 0 15px 30px rgba(0,0,0,0.4); z-index: 1000; transition: var(--transition); text-decoration: none; }
+.whatsapp-float:hover { transform: scale(1.1) rotate(10deg); }
+
+.policy-block { margin-bottom: 40px; }
+.policy-block h3 { margin-bottom: 15px; border-left: 3px solid #fff; padding-left: 15px; }
+
+footer { padding: 100px 0 50px; border-top: 1px solid var(--border); margin-top: 100px; }
+.footer-grid { display: grid; grid-template-columns: 2fr 1fr 1fr; gap: 50px; margin-bottom: 60px; }
+.footer-links a { display: block; color: var(--text-dim); text-decoration: none; margin-bottom: 12px; font-size: 0.9rem; }
+.footer-links a:hover { color: #fff; }
+
+@keyframes fadeInUp { from { opacity: 0; transform: translateY(30px); } to { opacity: 1; transform: translateY(0); } }
+
+@media (max-width: 768px) {
+    .nav-links { display: none; }
+    .form-grid, .footer-grid { grid-template-columns: 1fr; }
+    .hero { padding: 100px 0 60px; }
+    .booking-box { padding: 30px; }
+}
+</style>
+</head>
+<body>
+
+    <nav>
+        <div class="container nav-content">
+            <a href="index.html" class="logo">ARC AQUA WASH</a>
+            <div class="nav-links">
+                <a href="index.html">HOME</a>
+                <a href="index.html#services">SERVICES</a>
+                <a href="about.html">ABOUT & POLICIES</a>
+                <a href="index.html#book" class="btn btn-primary" style="padding: 8px 20px; margin-left: 20px;">BOOK NOW</a>
+            </div>
+        </div>
+    </nav>
+
+    <section class="container" style="padding: 80px 0;">
+        <div style="max-width: 800px;">
+            <h1 style="font-size: 3rem; margin-bottom: 30px;">About ARC AQUA WASH</h1>
+            <p style="font-size: 1.1rem; color: var(--text-dim); margin-bottom: 20px;">
+                ARC AQUA WASH Services is a trusted provider of professional water tank cleaning and doorstep car wash solutions. Our mission is to ensure cleanliness, hygiene, and convenience for every customer we serve.
+            </p>
+            <p style="font-size: 1.1rem; color: var(--text-dim); margin-bottom: 40px;">
+                With a strong commitment to quality and customer satisfaction, we deliver services that meet the highest industry standards. We understand the importance of clean water for your health and the value of maintaining your vehicle in excellent condition. Our trained professionals use modern equipment and safe cleaning techniques.
+            </p>
+
+            <h2 class="section-title" style="text-align: left; margin-top: 80px;">Detailed Service List</h2>
+            <div class="services-grid" style="margin-bottom: 80px;">
+                <div>
+                    <h3>🚗 Car Wash</h3>
+                    <ul style="color: var(--text-dim); margin-top: 15px; list-style: square; padding-left: 20px;">
+                        <li>Exterior Foam Wash</li>
+                        <li>Interior Vacuum Cleaning</li>
+                        <li>Full Car Detailing</li>
+                        <li>Waterless Car Wash Option</li>
+                    </ul>
+                </div>
+                <div>
+                    <h3>💧 Tank Cleaning</h3>
+                    <ul style="color: var(--text-dim); margin-top: 15px; list-style: square; padding-left: 20px;">
+                        <li>Overhead & Underground</li>
+                        <li>Residential & Commercial</li>
+                        <li>Sludge Removal</li>
+                        <li>Disinfection & Sterilization</li>
+                    </ul>
+                </div>
+            </div>
+
+            <hr style="border: 0; border-top: 1px solid var(--border); margin: 60px 0;">
+
+            <div id="terms" class="policy-block">
+                <h3>Terms of Use</h3>
+                <p color="var(--text-dim)">By using our services, you agree to comply with our terms and conditions. All bookings are subject to availability. Customers are required to provide accurate information during booking. We reserve the right to modify or discontinue services without prior notice.</p>
+            </div>
+
+            <div id="cancellation" class="policy-block">
+                <h3>Cancellation Policy</h3>
+                <p color="var(--text-dim)">Customers may cancel or reschedule their booking up to 24 hours before the scheduled service time without any charges. Cancellations made less than 24 hours before the service may incur a cancellation fee. No-shows or last-minute cancellations may not be eligible for refunds.</p>
+            </div>
+
+            <div id="privacy" class="policy-block">
+                <h3>Privacy Policy</h3>
+                <p color="var(--text-dim)">We respect your privacy and are committed to protecting your personal information. Any data collected during booking, such as name, contact number, and address, is used solely for service delivery and communication purposes. We do not share, sell, or distribute your personal information to third parties.</p>
+            </div>
+
+            <div class="policy-block" style="background: var(--accent); padding: 40px; border-radius: 8px;">
+                <h3>Contact Info</h3>
+                <p><strong>Email:</strong> adhoniramcherry@gmail.com</p>
+                <p><strong>WhatsApp:</strong> +91 6301569464</p>
+                <p><strong>Service Hours:</strong> 8:00 AM - 8:00 PM</p>
+                <a href="https://wa.me/916301569464" class="btn btn-primary" style="margin-top: 20px;">Message on WhatsApp</a>
+            </div>
+        </div>
+    </section>
+
+    <footer>
+        <div class="container" style="text-align:center">
+            <p style="color: #444;">&copy; 2026 ARC AQUA WASH Services. All Rights Reserved.</p>
+        </div>
+    </footer>
+
+    <a href="https://wa.me/916301569464" class="whatsapp-float" target="_blank">
+        <i class="fab fa-whatsapp"></i>
+    </a>
+
+</body>
+</html>
